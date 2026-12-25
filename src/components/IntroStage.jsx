@@ -10,6 +10,7 @@ import {
   FakeMusicPlayer,
   FakeOfficeAddress,
   FaqAndTerms,
+  GadgetShowcase,
   GaliNoticeBoard,
   LocalShopBanner,
   LuckyNumberBox,
@@ -157,13 +158,16 @@ export default function IntroStage({
         </div>
 
         <h1 id="main-heading" className="wordart-headline">
-          CONGRATS U R <span className="yellow-slab">WINER #999,999,999*</span>!!!
+          CONGRATS!! U WON <span className="yellow-slab">FREE eyePhone &amp; MyPad*</span>!!!
         </h1>
 
+        <GadgetShowcase />
+
         <p className="sub-rant">
-          wow omg u won the <u>SUPER MEGA FREE GIVEAWAY</u>!! i made this site on my brother&apos;s
-          pc at 2am pls dont tell mom!! no login no card no email... just pick 1 free thing below
-          and click fast before my wifi cuts out!!
+          OMG STOP EVERYTHING!! ur lucky number got picked for a <u>TOTALLY REAL*</u>{" "}
+          <strong>eyePhone 99 Pro Max + MyPad Air</strong> (100% genuine cardboard &amp; foil
+          edition, NOT affiliated with any fruit company)!! no card no email... just claim fast
+          before my wifi cuts out!!
         </p>
 
         <FakeMusicPlayer />

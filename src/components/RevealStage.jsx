@@ -80,6 +80,14 @@ export default function RevealStage({
             <span>$0.00</span>
           </div>
           <div className="receipt-row">
+            <span>Sharpie Marker (5 cameras)</span>
+            <span>$0.00</span>
+          </div>
+          <div className="receipt-row">
+            <span>Charger Adapter (missing)</span>
+            <span>$0.00</span>
+          </div>
+          <div className="receipt-row">
             <span>Express Shipping via Pigeon</span>
             <span>$0.00</span>
           </div>

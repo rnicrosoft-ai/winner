@@ -14,6 +14,146 @@ import {
   WHEEL_SLICES
 } from "../data/prankData.js";
 
+export function GadgetShowcase() {
+  return (
+    <div className="gadget-showcase" aria-label="Hilariously fake drawn phone and tablet parody">
+      <div className="gadget-card tilt-left">
+        <span className="gadget-badge">100% CARDBOARD*</span>
+        <svg viewBox="0 0 110 150" width="90" height="122" aria-hidden="true">
+          <rect
+            x="16"
+            y="10"
+            width="78"
+            height="130"
+            rx="16"
+            fill="#d9c3a3"
+            stroke="#000000"
+            strokeWidth="4"
+          />
+          <rect
+            x="24"
+            y="18"
+            width="36"
+            height="42"
+            rx="8"
+            fill="#444444"
+            stroke="#000000"
+            strokeWidth="2.5"
+          />
+          <circle cx="33" cy="28" r="5" fill="#111111" stroke="#00ffff" strokeWidth="1.5" />
+          <circle cx="49" cy="28" r="5" fill="#111111" stroke="#00ffff" strokeWidth="1.5" />
+          <circle cx="33" cy="40" r="5" fill="#111111" stroke="#00ffff" strokeWidth="1.5" />
+          <circle cx="49" cy="40" r="5" fill="#111111" stroke="#00ffff" strokeWidth="1.5" />
+          <circle cx="41" cy="52" r="4" fill="#ffff00" stroke="#000000" strokeWidth="1.5" />
+          <text
+            x="55"
+            y="95"
+            textAnchor="middle"
+            fontSize="11"
+            fontWeight="900"
+            fill="#cc0000"
+            fontFamily="Comic Sans MS, cursive"
+          >
+            eyePhone
+          </text>
+          <text
+            x="55"
+            y="110"
+            textAnchor="middle"
+            fontSize="9"
+            fontWeight="700"
+            fill="#000080"
+            fontFamily="Courier New, monospace"
+          >
+            99 PRO MAX
+          </text>
+          <text
+            x="55"
+            y="124"
+            textAnchor="middle"
+            fontSize="7"
+            fill="#333333"
+            fontFamily="Courier New, monospace"
+          >
+            (drawn in pen)
+          </text>
+        </svg>
+        <div className="gadget-caption">
+          <strong>eyePhone 99 Ultra*</strong>
+          <span>5 cameras + 1 torch sticker!</span>
+        </div>
+      </div>
+
+      <div className="gadget-plus" aria-hidden="true">
+        +
+      </div>
+
+      <div className="gadget-card tilt-right">
+        <span className="gadget-badge alt">SHINY FOIL*</span>
+        <svg viewBox="0 0 155 120" width="128" height="100" aria-hidden="true">
+          <rect
+            x="8"
+            y="10"
+            width="139"
+            height="100"
+            rx="10"
+            fill="#c0c0c0"
+            stroke="#000000"
+            strokeWidth="4"
+          />
+          <rect
+            x="17"
+            y="19"
+            width="121"
+            height="82"
+            rx="4"
+            fill="#e6f7ff"
+            stroke="#000080"
+            strokeWidth="2"
+            strokeDasharray="4 3"
+          />
+          <text
+            x="77"
+            y="50"
+            textAnchor="middle"
+            fontSize="15"
+            fontWeight="900"
+            fill="#ff0000"
+            fontFamily="Impact, sans-serif"
+          >
+            MyPad AIR*
+          </text>
+          <text
+            x="77"
+            y="68"
+            textAnchor="middle"
+            fontSize="9"
+            fontWeight="700"
+            fill="#000080"
+            fontFamily="Courier New, monospace"
+          >
+            &quot;touchscreen&quot; = tape
+          </text>
+          <text
+            x="77"
+            y="84"
+            textAnchor="middle"
+            fontSize="8"
+            fill="#008000"
+            fontFamily="Comic Sans MS, cursive"
+          >
+            battery: infinity (fake)
+          </text>
+        </svg>
+        <div className="gadget-caption">
+          <strong>MyPad Air Mega*</strong>
+          <span>extra-glossy tiffin lid screen!</span>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export function LocalShopBanner() {
   return (
     <div className="local-shop-banner">

@@ -163,6 +163,82 @@ body {
   text-align: center;
 }
 
+/* Hilariously fake cardboard eyePhone & MyPad showcase */
+.gadget-showcase {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0.5rem auto 1rem;
+  padding: 0.75rem 0.65rem;
+  background: repeating-linear-gradient(
+    -45deg,
+    #fff7cc,
+    #fff7cc 12px,
+    #ffe6f2 12px,
+    #ffe6f2 24px
+  );
+  border: 4px dashed #ff0000;
+  outline: 2px solid #000000;
+}
+
+.gadget-card {
+  position: relative;
+  background: #ffffff;
+  border: 3px solid #000000;
+  box-shadow: 5px 5px 0 #0000ff;
+  padding: 0.7rem 0.75rem 0.55rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.gadget-card.tilt-left {
+  transform: rotate(-2deg);
+}
+
+.gadget-card.tilt-right {
+  transform: rotate(2deg);
+}
+
+.gadget-badge {
+  position: absolute;
+  top: -10px;
+  left: -6px;
+  background: #ff0000;
+  color: #ffff00;
+  font-family: Impact, sans-serif;
+  font-size: 0.66rem;
+  padding: 0.1rem 0.4rem;
+  border: 2px solid #000000;
+  letter-spacing: 0.03em;
+}
+
+.gadget-badge.alt {
+  background: #0000ff;
+  color: #00ff00;
+  left: auto;
+  right: -6px;
+}
+
+.gadget-plus {
+  font-family: Impact, "Arial Black", sans-serif;
+  font-size: 2.3rem;
+  color: #ff0000;
+  text-shadow: 2px 2px 0 #ffff00, 3px 3px 0 #000000;
+}
+
+.gadget-caption {
+  display: flex;
+  flex-direction: column;
+  font-family: "Courier New", monospace;
+  font-size: 0.74rem;
+  line-height: 1.3;
+  color: #000080;
+}
+
 /* Local neighborhood cyber-cafe banner & widgets */
 .local-shop-banner {
   background: linear-gradient(90deg, #ff9900, #ffff00, #ff9900);
@@ -1415,6 +1491,8 @@ body {
 
   .wordart-headline,
   .yellow-slab,
+  .gadget-card.tilt-left,
+  .gadget-card.tilt-right,
   .fake-auth-bar,
   .fake-auth-bar.compact,
   .teen-music-box,

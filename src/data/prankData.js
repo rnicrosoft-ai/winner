@@ -2,6 +2,27 @@ export const MAX_DODGES = 4;
 
 export const PRIZES = [
   {
+    id: "eyephone",
+    title: "1x eyePhone 99 Pro Max Ultra",
+    icon: "📱",
+    emoji: "📱",
+    desc: "brand new!! 5 cameras + 1 torch drawn with black marker. zero charger inside."
+  },
+  {
+    id: "mypad",
+    title: "1x MyPad Air Mega (Dabba Edition)",
+    icon: "📲",
+    emoji: "📲",
+    desc: "huge screen made of foil + cardboard. touchscreen works (u touch it, it stays cardboard)."
+  },
+  {
+    id: "combo",
+    title: "eyePhone + MyPad COMBO PACK!!",
+    icon: "🎁",
+    emoji: "🎁",
+    desc: "includes 1 shiny empty box, 1 bent SIM pin, and 100% pure hope!!"
+  },
+  {
     id: "lambo",
     title: "1x Invisble Lamborgini",
     icon: "🚗",
@@ -21,27 +42,6 @@ export const PRIZES = [
     icon: "💨",
     emoji: "💨",
     desc: "already working!! just breath in to activate VIP plan."
-  },
-  {
-    id: "highfive",
-    title: "1 crispy hi-five",
-    icon: "✋",
-    emoji: "✋",
-    desc: "sent digitally by my cousin who knows computers."
-  },
-  {
-    id: "rock",
-    title: "Adopted Pet Rock (VIP)",
-    icon: "🪨",
-    emoji: "🪨",
-    desc: "already potty trained. stares back with zero thoughts."
-  },
-  {
-    id: "cool",
-    title: "Official Coolness License",
-    icon: "😎",
-    emoji: "😎",
-    desc: "signed in crayon by the president of my living room."
   },
   {
     id: "panipuri",
@@ -68,14 +68,14 @@ export const TAUNTS = [
 ];
 
 export const LOADING_STEPS = [
-  { pct: 7, text: "opening cardboard box..." },
-  { pct: 18, text: "blowing dust off old keyboard..." },
-  { pct: 31, text: "asking my uncle if u can have it..." },
-  { pct: 46, text: "typing HTML real fast... (oops typo)" },
-  { pct: 63, text: "painting invisible car with clear paint..." },
+  { pct: 7, text: "opening empty phone box..." },
+  { pct: 18, text: "drawing 5 cameras with black marker..." },
+  { pct: 31, text: "wrapping MyPad cardboard in shiny foil..." },
+  { pct: 46, text: "asking my uncle if u can have the charger... NO" },
+  { pct: 63, text: "printing fake glossy screen on Rs. 2 xerox..." },
   { pct: 77, text: "waving router out the window for wifi..." },
-  { pct: 89, text: "bribbing imaginary pigeon for express shipping..." },
-  { pct: 99, text: "uh oh wait a sec... checking receipts..." },
+  { pct: 89, text: "bribing imaginary pigeon for express shipping..." },
+  { pct: 99, text: "uh oh wait a sec... checking if phone is real..." },
   { pct: 100, text: "OK DONE!! READY 2 VIEW!!" }
 ];
 
@@ -87,15 +87,15 @@ export const HIGH_FIVE_LINES = [
 ];
 
 export const MARQUEE_ITEMS = [
-  "*** FREE PRIZE 4 U ***",
+  "*** U WON FREE eyePhone 99!! ***",
+  "FREE MyPad ULTRA (CARDBOARD)*",
   "100% REAL NO FAKE!!",
+  "NOT AFFILIATED WITH ANY FRUIT CO.",
+  "5 CAMERAS DRAWN IN SHARPIE",
+  "CHARGER NOT INCLUDED (EVER)",
   "MADE AT 2AM PLZ NO JUDGE",
-  "ASK MY COUSIN",
-  "HOW DO U CENTER A DIV",
-  "NOT A PRANK (JK)",
-  "ZERO DOLLARS GUARANTEED",
-  "POWERED BY INSTANT NOODLES",
-  "NO REFUNDS ON FREE AIR"
+  "ASK MY COUSIN RAJU",
+  "ZERO DOLLARS GUARANTEED"
 ];
 
 export const SECOND_MARQUEE_ITEMS = [
@@ -167,12 +167,12 @@ export const GUESTBOOK_ENTRIES = [
 export const TESTIMONIALS = [
   {
     stars: "★★★★★",
-    quote: "i got my invisble car today!! cant find it in the driveway tho",
+    quote: "got my eyePhone 99 today!! weighs 20 grams and smells like biscuit box",
     author: "- totally real Bob"
   },
   {
     stars: "★★★★★",
-    quote: "downloaded the extra ram and now my fridge plays music",
+    quote: "MyPad battery never dies!! (because it has no battery)",
     author: "- Dave from down the street"
   },
   {
@@ -182,13 +182,8 @@ export const TESTIMONIALS = [
   },
   {
     stars: "★★★★☆ (fixed to 5)",
-    quote: "the pet rock ate nothing and saved me $400 on snacks",
+    quote: "the 5 sharpie cameras take amazing imaginary selfies",
     author: "- Kevin (not my cousin)"
-  },
-  {
-    stars: "★★★★★",
-    quote: "10/10 would get tricked by spinning wheel again",
-    author: "- Definitely Real Sarah"
   },
   {
     stars: "★★★★★",
@@ -202,36 +197,36 @@ export const TESTIMONIALS = [
   },
   {
     stars: "★★★★★",
-    quote: "bhai site bhot heavy hai mere Purane PC mein fan full speed chala",
+    quote: "bhai eyePhone box mein sirf Parle-G wrapper nikla 10/10",
     author: "- Pappu bhai"
   }
 ];
 
 export const WHEEL_SLICES = [
-  { label: "FREE AIR", color: "#ff4d8d", prize: "u won 1 fresh breath of FREE AIR!! congrats!!" },
-  { label: "HI-FIVE", color: "#ffff00", prize: "u won 1 digital hi-five (pending mood)!!" },
-  { label: "0 COINS", color: "#00ccff", prize: "jackpot!! u won exactly 0 imaginary coins!!" },
-  { label: "NOTHING", color: "#66ff00", prize: "WHOA RARE DROP!! u won a whole box of nothing!!" },
-  { label: "A SMILE", color: "#ff9900", prize: "prize: 1 complimentary smirk from my cousin!" },
-  { label: "MYSTERY?", color: "#cc66ff", prize: "mystery revealed: it was a napkin doodle of a duck." }
+  { label: "eyePhone*", color: "#ff4d8d", prize: "u won 1 cardboard eyePhone 99!! (*not a real phone)" },
+  { label: "MyPad*", color: "#ffff00", prize: "u won 1 shiny tiffin-lid MyPad Ultra!! (*batteries don't exist)" },
+  { label: "EMPTY BOX", color: "#00ccff", prize: "jackpot!! 1 crisp EMPTY phone box!! (smells kinda fancy)" },
+  { label: "NO CHARGER", color: "#66ff00", prize: "WHOA RARE DROP!! charger sold separately (in imagination)!" },
+  { label: "FREE AIR", color: "#ff9900", prize: "prize: 1 complimentary breath of fresh air!" },
+  { label: "HI-FIVE", color: "#cc66ff", prize: "u won 1 crispy digital hi-five from Raju!" }
 ];
 
 export const COUSIN_CHAT_OPTIONS = [
   {
-    q: "is this real?",
-    a: "bro of course it is real* (*in our imagination, no data collected btw)"
+    q: "is the eyePhone real?",
+    a: "bro it literally has 5 cameras drawn in black marker. 100% real* (*cardboard)."
   },
   {
-    q: "where is my car?",
-    a: "parked right outside ur house. keep looking, its VERY invisible."
+    q: "does MyPad have Wi-Fi?",
+    a: "yes!! just write 'wifi' on it with a blue pen. instant speed."
   },
   {
-    q: "are u a robot?",
-    a: "beep boop i mean no i am totally human eating toast right now"
+    q: "where is the charger?",
+    a: "for the environment we removed the charger, cable, phone, and reality."
   },
   {
-    q: "can i get a refund?",
-    a: "sure!! i just refunded u $0.00 in spiritual currency. enjoy!!"
+    q: "is this site a scam?",
+    a: "nope, zero forms, zero data collected! just a goofy prank from ur friend lol"
   },
   {
     q: "who made this site?",
