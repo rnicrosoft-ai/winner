@@ -1,34 +1,31 @@
 # Totally Legit Mega Giveaway (React Prank Website)
 
-A lighthearted, clearly comedic parody prank website built with **React + Vite** — with **zero data collection** and **zero false alarms**.
+A lighthearted, deliberately sloppy parody prank website built with **React + Vite**, designed for laughs with friends.
 
-## What It Does
-- Lets your friend pick from absurd prizes (Invisible Lamborghini, 256 GB Extra RAM, Lifetime Supply of Air, Deluxe Digital High-Five).
-- Features a playful runaway **"Claim Free Prize"** button that dodges up to 4 times with teasing messages (plus a skip link so nobody gets stuck).
-- Plays a silly loading bar that pauses playfully at `99%` before revealing the joke.
-- Pops confetti and shows an **Official Gotcha Report** with a reassuring note that no data was collected and nothing was downloaded.
+## Features
+- Local cyber-cafe / 2am teen-dev parody layout (double marquees, crooked navbar, broken music player, live dukaan status, notice board, lucky number generator, rigged spinning wheel, preset cousin chat, rigged 5-star rating, fake parody ads, FAQ, guestbook, and multiple silly fake login buttons).
+- Playful runaway **Claim Free Prize** button, goofy Win95 loading bar, confetti **Gotcha** reveal, and `$0.00` receipt.
+- Roaming **Bubu** floating button (`tap bubu to get dudu`) opening a local passcode modal that unlocks a custom clickable message and resets on close.
+- Mobile responsive across phone and desktop viewports.
 
-## Privacy & Safety
-- **Zero data collection:** no forms, cookies, `localStorage`, analytics, or network requests.
-- **No false alarms:** no virus/hacked warnings, no real brand impersonation, no scary audio, and no browser locking.
-
-## Structure
-- `src/App.jsx` — Main stage flow (`intro` → `loading` → `reveal`)
-- `src/components/IntroStage.jsx` — Prize picker & runaway button arena
-- `src/components/LoadingStage.jsx` — Absurd fake progress bar
-- `src/components/RevealStage.jsx` — Confetti reveal & Official Gotcha Report
-- `src/components/ConfettiCanvas.jsx` — Pure canvas confetti burst
-- `src/data/prankData.js` — Prizes, taunts, loading steps, and punchlines
-
-## How to Run
+## Run Locally
 ```bash
 npm install
 npm run dev
 ```
 
-To create a production build:
+To create and preview a production build:
 
 ```bash
 npm run build
 npm run preview
 ```
+
+## Deploy to GitHub Pages
+This repo includes `.github/workflows/deploy.yml` and sets `base: "/winner/"` in `vite.config.js`.
+
+1. Commit and push your changes to `main`.
+2. On GitHub, open **Settings → Pages**.
+3. Under **Build and deployment → Source**, choose **GitHub Actions**.
+4. Once the workflow finishes, your site will be live at:
+   `https://rnicrosoft-ai.github.io/winner/`
